@@ -1,0 +1,118 @@
+{
+  "common": {
+    "retry": "Try again",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "errorTitle": "Something went wrong",
+    "errorBody": "We couldn’t load this. Check your connection and try again.",
+    "loading": "Loading…",
+    "seeAll": "See all",
+    "emptyAction": "Get started"
+  },
+  "tabs": {
+    "home": "Home",
+    "visits": "Visits",
+    "check": "AI Check",
+    "offers": "Offers",
+    "profile": "Profile"
+  },
+  "gallery": {
+    "gallery": "UI kit",
+    "language": "Language",
+    "english": "English",
+    "arabic": "العربية",
+    "typography": "Typography",
+    "colors": "Colors",
+    "buttons": "Buttons",
+    "iconButtons": "Icon buttons",
+    "pills": "Pills",
+    "chips": "Chips",
+    "cards": "Cards",
+    "sectionHeader": "Section header",
+    "avatars": "Avatars",
+    "inputs": "Inputs",
+    "stepper": "Stepper",
+    "toggle": "Toggle",
+    "empty": "Empty state",
+    "skeletons": "Skeletons",
+    "sheet": "Bottom sheet",
+    "trackers": "Tracker accents",
+    "displaySample": "Your care, quietly arranged",
+    "bodySample": "A calm place to book visits, follow offers, and keep your points.",
+    "points": "points",
+    "primary": "Continue",
+    "soft": "Soft",
+    "ghost": "Ghost",
+    "white": "White",
+    "glass": "Glass",
+    "disabled": "Disabled",
+    "small": "Small",
+    "mist": "Mist",
+    "gold": "120 pts",
+    "grey": "Draft",
+    "red": "Full",
+    "glassPill": "New",
+    "chipVisits": "Visits",
+    "chipOffers": "Offers",
+    "chipLabs": "Labs",
+    "cardTitle": "Membership",
+    "cardBody": "Selected cards use a sage border.",
+    "cardPlain": "Resting card",
+    "cardPlainBody": "Soft shadow, no hard edge.",
+    "partners": "Partners",
+    "emptyTitle": "No visits yet",
+    "emptyBody": "When you book a hospital visit, it will show up here.",
+    "emptyAction": "Browse offers",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "autofilled": "Autofilled",
+    "dashed": "Optional code",
+    "dashedPlaceholder": "If you have one",
+    "errorLabel": "Member ID",
+    "errorMessage": "Check the number and try again",
+    "openSheet": "Open sheet",
+    "sheetTitle": "Choose a time",
+    "sheetBody": "Sheets slide up over a soft scrim. Tap outside to close.",
+    "notifications": "Notifications",
+    "reminders": "Reminders"
+  },
+  "offers": {
+    "errorTitle": "Offers unavailable",
+    "errorBody": "We couldn’t load partner offers right now."
+  },
+  "visits": {
+    "errorTitle": "Visits unavailable",
+    "errorBody": "We couldn’t load your visits right now.",
+    "notFoundTitle": "Visit not found",
+    "notFoundBody": "This visit may have been removed or the link is out of date."
+  },
+  "trackers": {
+    "errorTitle": "Trackers unavailable",
+    "errorBody": "We couldn’t load today’s health trackers."
+  },
+  "profile": {
+    "errorTitle": "Profile unavailable",
+    "errorBody": "We couldn’t load your membership profile."
+  },
+  "family": {
+    "errorTitle": "Family unavailable",
+    "errorBody": "We couldn’t load your family members.",
+    "emptyTitle": "No family members yet",
+    "emptyBody": "Add a spouse, child, or parent to book and track care together.",
+    "emptyAction": "Add member",
+    "notFoundTitle": "Member not found",
+    "notFoundBody": "This family member may have been removed."
+  },
+  "notifications": {
+    "errorTitle": "Notifications unavailable",
+    "errorBody": "We couldn’t load your inbox right now."
+  },
+  "booking": {
+    "calendarPermission": "Calendar permission is required",
+    "noCalendar": "No calendar available",
+    "addedToCalendar": "Added to calendar",
+    "calendarFailed": "Could not add to calendar",
+    "bookingNotes": "Booking #{{code}}"
+  }
+}

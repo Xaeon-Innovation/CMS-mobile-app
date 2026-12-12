@@ -1,0 +1,118 @@
+{
+  "common": {
+    "retry": "حاول مرة أخرى",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "next": "التالي",
+    "errorTitle": "حدث خطأ ما",
+    "errorBody": "تعذّر التحميل. تحقق من الاتصال وحاول مرة أخرى.",
+    "loading": "جاري التحميل…",
+    "seeAll": "عرض الكل",
+    "emptyAction": "ابدأ"
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "visits": "الزيارات",
+    "check": "فحص ذكي",
+    "offers": "العروض",
+    "profile": "حسابي"
+  },
+  "gallery": {
+    "gallery": "مكتبة الواجهة",
+    "language": "اللغة",
+    "english": "English",
+    "arabic": "العربية",
+    "typography": "الخط",
+    "colors": "الألوان",
+    "buttons": "الأزرار",
+    "iconButtons": "أزرار الأيقونات",
+    "pills": "الشارات",
+    "chips": "الاختيارات",
+    "cards": "البطاقات",
+    "sectionHeader": "عنوان القسم",
+    "avatars": "الصور الرمزية",
+    "inputs": "الحقول",
+    "stepper": "خطوات",
+    "toggle": "مفتاح",
+    "empty": "حالة فارغة",
+    "skeletons": "هياكل التحميل",
+    "sheet": "اللوحة السفلية",
+    "trackers": "ألوان المتابعة",
+    "displaySample": "رعايتك، بهدوء",
+    "bodySample": "مكان هادئ لحجز الزيارات ومتابعة العروض ونقاطك.",
+    "points": "نقطة",
+    "primary": "متابعة",
+    "soft": "هادئ",
+    "ghost": "شفاف",
+    "white": "أبيض",
+    "glass": "زجاجي",
+    "disabled": "معطّل",
+    "small": "صغير",
+    "mist": "ضباب",
+    "gold": "١٢٠ نقطة",
+    "grey": "مسودة",
+    "red": "مكتمل",
+    "glassPill": "جديد",
+    "chipVisits": "الزيارات",
+    "chipOffers": "العروض",
+    "chipLabs": "المختبر",
+    "cardTitle": "العضوية",
+    "cardBody": "البطاقة المحددة بإطار أخضر ناعم.",
+    "cardPlain": "بطاقة هادئة",
+    "cardPlainBody": "ظل خفيف بلا حافة قاسية.",
+    "partners": "الشركاء",
+    "emptyTitle": "لا زيارات بعد",
+    "emptyBody": "حين تحجز زيارة في مستشفى شريك، ستظهر هنا.",
+    "emptyAction": "تصفح العروض",
+    "email": "البريد",
+    "emailPlaceholder": "you@example.com",
+    "autofilled": "مملوء تلقائياً",
+    "dashed": "رمز اختياري",
+    "dashedPlaceholder": "إن وُجد",
+    "errorLabel": "رقم العضوية",
+    "errorMessage": "تحقق من الرقم ثم أعد المحاولة",
+    "openSheet": "فتح اللوحة",
+    "sheetTitle": "اختر وقتاً",
+    "sheetBody": "ترتفع اللوحة بنعومة فوق غشاء خفيف. المس الخارج للإغلاق.",
+    "notifications": "التنبيهات",
+    "reminders": "التذكيرات"
+  },
+  "offers": {
+    "errorTitle": "العروض غير متاحة",
+    "errorBody": "تعذّر تحميل عروض الشركاء الآن."
+  },
+  "visits": {
+    "errorTitle": "الزيارات غير متاحة",
+    "errorBody": "تعذّر تحميل زياراتك الآن.",
+    "notFoundTitle": "الزيارة غير موجودة",
+    "notFoundBody": "ربما حُذفت هذه الزيارة أو انتهت صلاحية الرابط."
+  },
+  "trackers": {
+    "errorTitle": "المتابعة غير متاحة",
+    "errorBody": "تعذّر تحميل متابعات الصحة لليوم."
+  },
+  "profile": {
+    "errorTitle": "الملف غير متاح",
+    "errorBody": "تعذّر تحميل ملف عضويتك."
+  },
+  "family": {
+    "errorTitle": "العائلة غير متاحة",
+    "errorBody": "تعذّر تحميل أفراد عائلتك.",
+    "emptyTitle": "لا أفراد بعد",
+    "emptyBody": "أضف زوجاً أو ابناً أو والداً لحجز الرعاية ومتابعتها معاً.",
+    "emptyAction": "إضافة فرد",
+    "notFoundTitle": "العضو غير موجود",
+    "notFoundBody": "ربما أُزيل هذا الفرد من العائلة."
+  },
+  "notifications": {
+    "errorTitle": "التنبيهات غير متاحة",
+    "errorBody": "تعذّر تحميل صندوق التنبيهات الآن."
+  },
+  "booking": {
+    "calendarPermission": "يلزم إذن التقويم",
+    "noCalendar": "لا يوجد تقويم متاح",
+    "addedToCalendar": "أُضيف إلى التقويم",
+    "calendarFailed": "تعذّرت الإضافة إلى التقويم",
+    "bookingNotes": "حجز رقم {{code}}"
+  }
+}

@@ -1,0 +1,42 @@
+import {
+  Activity,
+  Apple,
+  Baby,
+  Bone,
+  Brain,
+  Ear,
+  Eye,
+  FlaskConical,
+  HeartPulse,
+  Hospital,
+  Microscope,
+  Scan,
+  Stethoscope,
+  Syringe,
+  Toothbrush,
+  UserRound,
+  type LucideIcon,
+} from 'lucide-react-native';
+
+import type { SpecialtyIconKey } from '@/features/booking/types';
+
+export const specialtyIcons: Record<SpecialtyIconKey, LucideIcon> = {
+  derm: Scan,
+  lab: FlaskConical,
+  peds: Baby,
+  cardio: HeartPulse,
+  physio: Activity,
+  dental: Toothbrush,
+  eye: Eye,
+  gp: Stethoscope,
+  obgyn: UserRound,
+  nutrition: Apple,
+  ortho: Bone,
+  ent: Ear,
+  neuro: Brain,
+  psych: Brain,
+  urology: Microscope,
+  gastro: Hospital,
+  endo: Syringe,
+  checkups: Hospital,
+};
